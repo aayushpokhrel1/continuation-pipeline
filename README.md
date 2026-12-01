@@ -269,6 +269,6 @@ not *what the agent can do*.
 
 ## License
 
-This project is licensed under the MIT License, see [LICENSE](LICENSE) for details.
+This project is licensed under the Apache License 2.0. See [LICENSE](LICENSE) for details.
 
-**Copyright © 2026 Aayush Pokhrel**
+**Copyright © 2026 Enamel Vault LLC**
